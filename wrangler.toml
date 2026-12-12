@@ -1,0 +1,55 @@
+name = "dropbag"
+main = "src/index.ts"
+compatibility_date = "2025-02-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+APP_ORIGIN = "https://dropbag.io"
+SANDBOX_ORIGIN = "https://sandbox.dropbag-assets.com"
+ALLOWED_MCP_HOSTS = "dropbag.io,mcp.dropbag.io,localhost:8787"
+ALLOWED_MCP_ORIGINS = "https://dropbag.io,https://claude.ai,https://cursor.sh,http://localhost:8787"
+TURNSTILE_SITE_KEY = "1x00000000000000000000AA"
+STRIPE_PRICE_PRO = "price_dropbag_pro_29_monthly"
+STRIPE_PRICE_STUDIO = "price_dropbag_studio_79_monthly"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dropbag-db"
+database_id = "00000000-0000-4000-8000-000000000001"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "DROPBAG_RAW"
+bucket_name = "dropbag-raw"
+preview_bucket_name = "dropbag-raw-preview"
+
+[[r2_buckets]]
+binding = "DROPBAG_SANDBOX"
+bucket_name = "dropbag-sandbox"
+preview_bucket_name = "dropbag-sandbox-preview"
+
+[[queues.producers]]
+binding = "COMPILE_QUEUE"
+queue = "dropbag-compile-queue"
+
+[[queues.consumers]]
+queue = "dropbag-compile-queue"
+max_batch_size = 5
+max_batch_timeout = 10
+max_retries = 3
+dead_letter_queue = "dropbag-compile-dlq"
+
+# Secrets to set via `wrangler secret put`:
+# - TURNSTILE_SECRET_KEY
+# - ENCRYPTION_KEY (32-byte base64 AES-256-GCM key for 24h secret quarantine drawer)
+# - R2_ACCOUNT_ID
+# - R2_ACCESS_KEY_ID
+# - R2_SECRET_ACCESS_KEY
+# - DEEPGRAM_API_KEY
+# - ASSEMBLYAI_API_KEY
+# - STRIPE_SECRET_KEY
+
+[assets]
+directory = "./web"
+binding = "ASSETS"
+run_worker_first = true

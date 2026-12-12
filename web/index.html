@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>DropBag — Client brand kits</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap row">
+        <a href="/" class="brand"
+          ><svg
+            width="36"
+            height="38"
+            viewBox="0 0 38 40"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3.5"
+          >
+            <path d="M11 14v-3a8 8 0 0 1 16 0v3" />
+            <path
+              fill="currentColor"
+              stroke-linejoin="round"
+              d="M3 13h32l-3 23H6z"
+            />
+            <path stroke="#67f2bb" d="M12 20a7 7 0 0 0 14 0" /></svg
+          >DropBag</a
+        >
+        <nav>
+          <a href="/#workflow">How it works</a><a href="/#sample">Sample kit</a
+          ><a href="/#pricing">Pricing</a>
+        </nav>
+        <button class="primary" data-create>Create a bag <span>→</span></button>
+      </div>
+    </header>
+    <main id="home" hidden>
+      <div class="wrap hero">
+        <div>
+          <small><i></i> Client onboarding</small>
+          <h1>One link.<br />One <em>brand kit.</em></h1>
+          <p>
+            Collect logos, files and briefs in one place. Get a shareable brand
+            kit, an organised ZIP and an MCP endpoint for your AI tools.
+          </p>
+          <div class="actions">
+            <button data-create class="primary">
+              Create a free bag <span>→</span></button
+            ><a class="btn" href="#sample"
+              ><svg
+                width="19"
+                height="19"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.8"
+              >
+                <path d="M2 12Q12 -4 22 12Q12 28 2 12Z" />
+                <circle cx="12" cy="12" r="3" /></svg
+              >View sample kit</a
+            >
+          </div>
+          <div class="hint">No sign-up required <b>·</b> No credit card</div>
+        </div>
+        <img
+          src="/folder.svg"
+          alt="A mint folder collecting photography, typography and colour swatches"
+        />
+      </div>
+      <section id="workflow">
+        <div class="wrap">
+          <small>How it works</small>
+          <h2>From first drop to handoff.</h2>
+          <div class="steps">
+            <article>
+              <strong>01</strong>
+              <h3>Share one link</h3>
+              <p>
+                Create a bag and send the upload link to your client. They can
+                open it without an account.
+              </p>
+            </article>
+            <article>
+              <strong>02</strong>
+              <h3>Collect the brief</h3>
+              <p>
+                Add files, website links and voice notes. DropBag checks for
+                duplicates and sorts assets by type.
+              </p>
+            </article>
+            <article>
+              <strong>03</strong>
+              <h3>Hand over the kit</h3>
+              <p>
+                Review colours, fonts and missing files. Share the kit link,
+                download a ZIP or connect an MCP client.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="wrap" id="pricing">
+        <small>Pricing</small>
+        <h2>Choose your plan.</h2>
+        <div class="steps">
+          <article>
+            <h3>Free</h3>
+            <p>$0</p>
+            <button data-create>Create a bag</button>
+          </article>
+          <article>
+            <h3>Pro</h3>
+            <p>$29 USD / month</p>
+            <button data-plan="pro">Choose Pro →</button>
+          </article>
+          <article>
+            <h3>Studio</h3>
+            <p>$79 USD / month</p>
+            <button data-plan="studio">Choose Studio →</button>
+          </article>
+        </div>
+      </section>
+    </main>
+    <main class="wrap page" id="page" hidden></main>
+    <footer>
+      <div class="wrap row">
+        DropBag <a href="https://github.com/SativusCrocus/Drop-Bag">GitHub →</a>
+      </div>
+    </footer>
+    <dialog aria-labelledby="title">
+      <button id="close" aria-label="Close">×</button>
+      <h2 id="title">Create a bag</h2>
+      <div id="panel"></div>
+    </dialog>
+    <div id="notice" role="status"></div>
+  </body>
+</html>

@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0.0",
+  "bag_id": "bag_kestrel94a8c102",
+  "version": 1,
+  "compiled_at": "2026-12-12T18:30:00.000Z",
+  "client_name": "Kestrel Roasters",
+  "agency_name": "Northstar Webflow & Shopify Studio",
+  "brand_tokens": {
+    "colors": [
+      {
+        "name": "Brand accent",
+        "role": "accent",
+        "value": "#D97706",
+        "source_type": "brand_guidelines_pdf",
+        "source_pointer": "/03-brand-docs/kestrel-brand-guidelines-2026.pdf#color-3",
+        "confidence": 0.99,
+        "overridden_sources": [
+          {
+            "value": "#E58A1E",
+            "source_type": "website_css",
+            "source_pointer": "https://kestrelroasters.com#css-color-3"
+          }
+        ]
+      },
+      {
+        "name": "Brand primary",
+        "role": "primary",
+        "value": "#2C1810",
+        "source_type": "brand_guidelines_pdf",
+        "source_pointer": "/03-brand-docs/kestrel-brand-guidelines-2026.pdf#color-1",
+        "confidence": 0.99,
+        "overridden_sources": [
+          {
+            "value": "#311B12",
+            "source_type": "vector_svg",
+            "source_pointer": "/01-logos-vector/kestrel-primary-wordmark.svg#color-1"
+          },
+          {
+            "value": "#3B2219",
+            "source_type": "website_css",
+            "source_pointer": "https://kestrelroasters.com#css-color-1"
+          }
+        ]
+      },
+      {
+        "name": "Brand secondary",
+        "role": "secondary",
+        "value": "#C89B6E",
+        "source_type": "brand_guidelines_pdf",
+        "source_pointer": "/03-brand-docs/kestrel-brand-guidelines-2026.pdf#color-2",
+        "confidence": 0.99,
+        "overridden_sources": []
+      },
+      {
+        "name": "Brand surface",
+        "role": "surface",
+        "value": "#FAF6F1",
+        "source_type": "website_css",
+        "source_pointer": "https://kestrelroasters.com#css-color-4",
+        "confidence": 0.88,
+        "overridden_sources": []
+      }
+    ],
+    "typography": [
+      {
+        "name": "body Typeface",
+        "role": "body",
+        "value": "Plus Jakarta Sans",
+        "source_type": "brand_guidelines_pdf",
+        "source_pointer": "/03-brand-docs/kestrel-brand-guidelines-2026.pdf#font-2",
+        "confidence": 0.99,
+        "overridden_sources": [
+          {
+            "value": "Inter",
+            "source_type": "website_css",
+            "source_pointer": "https://kestrelroasters.com#css-font-2"
+          }
+        ]
+      },
+      {
+        "name": "display Typeface",
+        "role": "display",
+        "value": "Fraunces",
+        "source_type": "brand_guidelines_pdf",
+        "source_pointer": "/03-brand-docs/kestrel-brand-guidelines-2026.pdf#font-1",
+        "confidence": 0.99,
+        "overridden_sources": []
+      }
+    ],
+    "source_precedence": [
+      "brand_guidelines_pdf",
+      "vector_svg",
+      "website_css",
+      "raster_or_copy"
+    ]
+  },
+  "project_brief": {
+    "client_name": "Kestrel Roasters",
+    "summary": "Rebuilding Kestrel Roasters' direct-to-consumer Shopify Plus storefront and wholesale cafe portal ahead of the Q1 single-origin harvest drop. Keep the deep espresso primary (#2C1810) and warm crema surface (#FAF6F1), highlight roast-date freshness, and streamline 2-click recurring bag subscriptions.",
+    "objectives": [
+      "Launch high-converting Shopify Plus subscription flow with 2-click grind & cadence selection",
+      "Unify wholesale cafe ordering portal with retail brand typography (Fraunces + Plus Jakarta Sans)"
+    ],
+    "target_audience": [
+      "Specialty pour-over home brewers aged 25-48",
+      "Independent boutique cafes and regional bakery wholesale buyers"
+    ],
+    "deliverables": [
+      "Custom Shopify Plus theme with live roast-date badge",
+      "Wholesale B2B portal landing page",
+      "Reusable Brand Kit & MCP context endpoint for studio engineers"
+    ],
+    "tone_and_voice": [
+      "Warm",
+      "Craft-focused",
+      "Unpretentious"
+    ],
+    "constraints": [
+      "2 credential(s) intercepted and scrubbed from reusable kit artifacts; accessible only via 24h owner burn-after-read drawer."
+    ],
+    "website_headlines": [
+      "Small-Batch Single-Origin Coffee, Roasted Every Tuesday",
+      "From High-Altitude Micro-Lots to Your Morning Pour"
+    ],
+    "voice_transcript_excerpt": "Hey team, excited to kick off the Shopify redesign. Main goal is making subscriptions effortless on mobile and keeping our espresso brown from the 2026 PDF guide—ignore the older hex on the live site."
+  },
+  "assets": [
+    {
+      "id": "ast_8d1c2e44a1",
+      "original_name": "Kestrel_Primary Wordmark FINAL.svg",
+      "normalized_path": "/01-logos-vector/kestrel-primary-wordmark-final.svg",
+      "category": "01-logos-vector",
+      "mime_type": "image/svg+xml",
+      "size_bytes": 4812,
+      "sha256": "8d1c2e44a1b90f32e7c6a5514e0f239d10899c4e7f9c12a11b2c3d4e5f607182",
+      "is_vector": true,
+      "width_px": 640,
+      "height_px": 180,
+      "extracted_colors": ["#311B12", "#C89B6E"],
+      "extracted_fonts": ["Fraunces"]
+    },
+    {
+      "id": "ast_4a9f01bc22",
+      "original_name": "Kestrel Logo Square.png",
+      "normalized_path": "/02-logos-raster/kestrel-logo-square.png",
+      "category": "02-logos-raster",
+      "mime_type": "image/png",
+      "size_bytes": 184220,
+      "sha256": "4a9f01bc227890ef112233445566778899aabbccddeeff001122334455667788",
+      "is_vector": false,
+      "width_px": 2048,
+      "height_px": 2048,
+      "dpi": 300
+    },
+    {
+      "id": "ast_1e77aa901b",
+      "original_name": "Kestrel Brand Guidelines 2026.pdf",
+      "normalized_path": "/03-brand-docs/kestrel-brand-guidelines-2026.pdf",
+      "category": "03-brand-docs",
+      "mime_type": "application/pdf",
+      "size_bytes": 2418900,
+      "sha256": "1e77aa901b23456789abcdef0123456789abcdef0123456789abcdef01234567",
+      "is_vector": true,
+      "extracted_colors": ["#2C1810", "#C89B6E", "#D97706"],
+      "extracted_fonts": ["Fraunces", "Plus Jakarta Sans"]
+    },
+    {
+      "id": "ast_9c33fe1102",
+      "original_name": "IMG_4821_PourOverHero.jpg",
+      "normalized_path": "/04-media/img-4821-pour-over-hero.jpg",
+      "category": "04-media",
+      "mime_type": "image/jpeg",
+      "size_bytes": 1620400,
+      "sha256": "9c33fe1102fedcba9876543210fedcba9876543210fedcba9876543210fedcba",
+      "is_vector": false,
+      "width_px": 3200,
+      "height_px": 2133,
+      "dpi": 300
+    },
+    {
+      "id": "ast_5f21cc8844",
+      "original_name": "founder_voice_brief.webm",
+      "normalized_path": "/05-brief-and-transcript/founder-voice-brief.webm",
+      "category": "05-brief-and-transcript",
+      "mime_type": "audio/webm",
+      "size_bytes": 412800,
+      "sha256": "5f21cc884400112233445566778899aabbccddeeff00112233445566778899aa",
+      "is_vector": false
+    }
+  ],
+  "deduplicated_count": 3,
+  "website_crawls": [
+    {
+      "url": "https://kestrelroasters.com",
+      "title": "Kestrel Roasters — Specialty Single-Origin Coffee",
+      "meta_description": "Small-batch single-origin coffee roasted every Tuesday in Portland.",
+      "headlines": [
+        "Small-Batch Single-Origin Coffee, Roasted Every Tuesday",
+        "From High-Altitude Micro-Lots to Your Morning Pour"
+      ],
+      "css_custom_properties": {
+        "--brand-primary": "#3B2219",
+        "--brand-accent": "#E58A1E",
+        "--brand-surface": "#FAF6F1"
+      },
+      "hex_colors": ["#3B2219", "#E58A1E", "#FAF6F1"],
+      "web_fonts": ["Fraunces", "Inter"],
+      "og_image": "https://kestrelroasters.com/og-kestrel.jpg",
+      "favicon": "https://kestrelroasters.com/favicon.ico"
+    }
+  ],
+  "voice_transcripts": [
+    {
+      "provider": "deepgram-nova-3",
+      "duration_seconds": 94,
+      "language": "en",
+      "transcript_text": "Hey team, excited to kick off the Shopify redesign. Main goal is making subscriptions effortless on mobile and keeping our espresso brown from the 2026 PDF guide—ignore the older hex on the live site. Shopify admin token is [REDACTED:SHOPIFY_ACCESS_TOKEN:sec_a1b2c3d4].",
+      "redacted_secret_count": 1,
+      "source_file": "/05-brief-and-transcript/founder-voice-brief.webm"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "gap-monochrome-svg",
+      "severity": "recommended",
+      "category": "01-logos-vector",
+      "title": "Missing Inverted / Monochrome White SVG Mark",
+      "reason": "Dark footer and packaging mockups require a single-color light vector mark in addition to the primary dark wordmark.",
+      "expected_formats": [".svg", ".eps"],
+      "patch_url": "https://dropbag.io/?patch=gap-monochrome-svg&accept=.svg,.eps",
+      "resolved": false
+    }
+  ],
+  "quarantine_summary": {
+    "total_intercepted": 2,
+    "secret_types": ["shopify_access_token", "cms_password"],
+    "drawer_expires_in_hours": 24,
+    "drawer_access_scope": "owner_token_only"
+  },
+  "zip_r2_key": "sandbox/bag_kestrel94a8c102/v1/kestrel-roasters-brand-kit-v1.zip",
+  "mcp_endpoint": "https://dropbag.io/mcp/bag_kestrel94a8c102"
+}

@@ -8,6 +8,10 @@ Collect a client's logos, links and creative brief through one upload link. Drop
 
 ## Try the interface
 
+![DropBag desktop interface](docs/desktop.webp)
+
+[Mobile preview](docs/mobile.webp)
+
 From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory web` and open [localhost:8000](http://localhost:8000). Choose **View sample kit** to explore Kestrel Roasters. Static preview needs no keys. Creating links, uploading, compiling and checkout require a configured Worker.
 
 ## How a handoff works
