@@ -1,5 +1,5 @@
 import { zipSync, unzipSync } from "fflate";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import {
   compileBagFromInputs,
   parseWebsiteHtml,
@@ -670,7 +670,7 @@ describe("DropBag 4-Stage Compiler, Deterministic Precedence & v1 -> v2 Gap Patc
 
 describe("DropBag Sandbox Headers & Streamable HTTP MCP Endpoint", () => {
   it("enforces Content-Disposition: attachment and strict sandbox CSP on untrusted SVG/HTML uploads", async () => {
-    const { env } = createTestEnv();
+    const { env, sandboxBucket } = createTestEnv();
     const bagId = "bag_sandbox_01";
     const kit = generateCapabilityToken("kit_token");
     const drop = generateCapabilityToken("drop_token");
@@ -721,6 +721,29 @@ describe("DropBag Sandbox Headers & Streamable HTTP MCP Endpoint", () => {
     expect(kitResp.headers.get("Content-Security-Policy")).toContain("sandbox");
     expect(kitResp.headers.get("X-Content-Type-Options")).toBe("nosniff");
     expect(kitResp.headers.get("X-Frame-Options")).toBe("DENY");
+    expect(kitResp.headers.get("Cache-Control")).toContain("no-store");
+
+    // A relative asset name is always looked up under the verified bag's assets.
+    const getAsset = vi.spyOn(sandboxBucket, "get");
+    try {
+      const relativeName = "02-documents/guide.pdf";
+      const req = new Request("https://sandbox.dropbag-assets.com/", {
+        method: "HEAD",
+        headers: { Authorization: `Bearer ${kit.token}` },
+      });
+      const response = await handleSandboxAssetRequest(req, bagId, relativeName, env);
+      expect(response.status).toBe(404);
+      expect(getAsset).toHaveBeenCalledExactlyOnceWith(`sandbox/${bagId}/assets/${relativeName}`);
+
+      getAsset.mockClear();
+      const missingAuth = await handleSandboxAssetRequest(
+        new Request("https://sandbox.dropbag-assets.com/"), bagId, relativeName, env
+      );
+      expect(missingAuth.status).toBe(401);
+      expect(getAsset).not.toHaveBeenCalled();
+    } finally {
+      getAsset.mockRestore();
+    }
   });
 
   it("enforces Host/Origin 403 validation, scoped kit_token auth, and readOnlyHint MCP tools", async () => {
